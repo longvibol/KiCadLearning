@@ -1,0 +1,1 @@
+(sym_lib_table (version 7) (lib (name "PCM_JVO_Battery")(type "KiCad")(uri "${KIPRJMOD}/../Library/symbols/JVO_Battery.kicad_sym")(options "")(descr "Portable JVO v1.3.0")))
